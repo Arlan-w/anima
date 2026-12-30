@@ -1,0 +1,99 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #eeeeee;
+}
+
+.space {
+    width: 700px;
+    height: 500px;
+    margin: 30px auto;
+    position: relative;
+    background: #101525;
+    border-radius: 15px;
+}
+
+.sun {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    background-image: url("sprite.png");
+    background-size: 300% 100%;
+    background-position: left center;
+}
+
+.earth-orbit {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border: 1px dashed white;
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+    animation: earthMove 8s linear infinite;
+}
+
+.earth {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    top: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-image: url("sprite.png");
+    background-size: 300% 100%;
+    background-position: center center;
+}
+
+.moon-orbit {
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    border: 1px dashed white;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    animation: moonMove 2s linear infinite;
+}
+
+.moon {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-image: url("sprite.png");
+    background-size: 300% 100%;
+    background-position: right center;
+}
+
+@keyframes earthMove {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes moonMove {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
